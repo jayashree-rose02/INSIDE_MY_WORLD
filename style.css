@@ -1,0 +1,90 @@
+body.bg {
+  margin: 0;
+  font-family: Arial;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+}
+
+/* GLASS BOX */
+.glass {
+  width: 90%;
+  max-width: 500px;
+  margin: 80px auto;
+  padding: 20px;
+  border-radius: 20px;
+  background: rgba(255,255,255,0.1);
+  backdrop-filter: blur(10px);
+  text-align: center;
+  position: relative;
+  z-index: 2;
+}
+
+/* INPUT */
+input {
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+}
+
+/* BUTTON */
+button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  background: #ff4d6d;
+  color: white;
+  cursor: pointer;
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  gap: 15px;
+}
+
+/* CARD */
+.card {
+  background: white;
+  color: black;
+  border-radius: 15px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.card img {
+  width: 100%;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+/* SELECTED */
+.selected {
+  border: 3px solid red;
+}
+
+/* THANK YOU TEXT */
+.thank {
+  font-size: 60px;
+  color: gold;
+  text-shadow: 0 0 20px gold, 0 0 40px orange;
+}
+
+/* DATA BOX */
+.dataBox {
+  margin-top: 20px;
+  background: rgba(0,0,0,0.4);
+  padding: 10px;
+  border-radius: 10px;
+}
+
+/* FIREWORK CANVAS */
+canvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1; /* behind text */
+  pointer-events: none;
+}
